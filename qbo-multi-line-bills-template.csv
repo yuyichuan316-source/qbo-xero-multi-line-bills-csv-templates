@@ -1,0 +1,6 @@
+Bill No.,Supplier,Bill Date,Due Date,Terms,Memo,Account,Line Description,Line Amount,Line Tax Code
+INV-2026-8401,84 Lumber Supply,2026-12-10,2027-01-09,Net 30,Job #402 Oakridge Framing,Cost of Goods Sold:Lumber & Materials,2x4x8 SPF Kiln-Dried Studs (120 EA x $4.85),582.00,GST
+INV-2026-8401,84 Lumber Supply,2026-12-10,2027-01-09,Net 30,Job #402 Oakridge Framing,Cost of Goods Sold:Lumber & Materials,7/16 OSB Structural Sheathing 4x8 (40 SHT x $18.75),750.00,GST
+INV-2026-8401,84 Lumber Supply,2026-12-10,2027-01-09,Net 30,Job #402 Oakridge Framing,Cost of Goods Sold:Hardware & Fasteners,Simpson Strong-Tie LUS28 Joist Hangers (3 BOX x $64.00),192.00,GST
+INV-2026-8401,84 Lumber Supply,2026-12-10,2027-01-09,Net 30,Job #402 Oakridge Framing,Cost of Goods Sold:Delivery & Freight,Jobsite Boom Truck Delivery Surcharge,145.00,GST
+INV-2026-8401,84 Lumber Supply,2026-12-10,2027-01-09,Net 30,Job #402 Oakridge Framing,Cost of Goods Sold:Lumber & Materials,Contractor Trade Discount (-5%),-76.20,GST
