@@ -1,0 +1,5 @@
+*ContactName,EmailAddress,POAddressLine1,InvoiceNumber,*InvoiceDate,*DueDate,InventoryItemCode,*Description,*Quantity,*UnitAmount,*AccountCode,*TaxType,TrackingName1,TrackingOption1,Currency
+Bunnings Trade,accounts@bunnings.com.au,120 Industrial Rd,BUN-904821,2026-12-10,2027-01-09,,90x45mm MGP10 Pine Framing 4.8m,85,18.40,300,GST on Expenses,Job,402-Oakridge,AUD
+Bunnings Trade,accounts@bunnings.com.au,120 Industrial Rd,BUN-904821,2026-12-10,2027-01-09,,19mm Structural Yellow Tongue Flooring 3600x800,32,46.50,300,GST on Expenses,Job,402-Oakridge,AUD
+Bunnings Trade,accounts@bunnings.com.au,120 Industrial Rd,BUN-904821,2026-12-10,2027-01-09,,Paslode 75mm Galvanised Framing Nails 3000pk,4,112.00,300,GST on Expenses,Job,402-Oakridge,AUD
+Bunnings Trade,accounts@bunnings.com.au,120 Industrial Rd,BUN-904821,2026-12-10,2027-01-09,,Crane Truck Site Delivery Fee,1,135.00,310,GST on Expenses,Job,402-Oakridge,AUD
