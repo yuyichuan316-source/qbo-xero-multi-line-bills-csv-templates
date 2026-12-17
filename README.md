@@ -10,6 +10,8 @@ Free, ready-to-import CSV templates and Excel math-verification formulas for boo
 
 - [`qbo-multi-line-bills-template.csv`](./qbo-multi-line-bills-template.csv) — Multi-line Bills CSV for **QuickBooks Online Canada, UK, Australia (Essentials+)** & **US QBO Advanced / SaasAnt / Transaction Pro**
 - [`xero-multi-line-bills-template.csv`](./xero-multi-line-bills-template.csv) — Multi-line Bills CSV for **Xero (All Regions & Plans)** with regional `*TaxType` reference
+- [`electrical-plumbing-supply-invoice-qbo-template.csv`](./electrical-plumbing-supply-invoice-qbo-template.csv) — Real-world **Electrical, Plumbing & HVAC Supply-House Bill CSV** (Ferguson/Rexel/Wolseley style) with `$0.00` backorder handling, counter trade discounts, and freight lines
+- [`lumber-yard-estimator-excel-audit-template.csv`](./lumber-yard-estimator-excel-audit-template.csv) — **Construction Estimator & Custom Home Builder Excel Audit CSV** separating `Ordered Qty` vs `Shipped Qty` so backordered SKUs never inflate job costing
 
 ---
 
@@ -48,10 +50,13 @@ Check the subtotal invariant at the bottom:
 
 ---
 
-## Free Converters & Video Walkthrough
+## Free Converters, Guides & Video Walkthroughs
 
 - **PDF Invoice Line Items → QuickBooks Online CSV**: https://lineitemflow.com/convert/pdf-invoice-line-items-to-quickbooks-csv
+- **Electrical & Plumbing Supply House PDF → CSV**: https://lineitemflow.com/convert/electrical-plumbing-supply-invoice-pdf-to-csv
+- **Construction & Lumber Yard Invoice PDF → QuickBooks**: https://lineitemflow.com/convert/construction-invoice-pdf-to-quickbooks
 - **Multi-Page PDF Invoice → Math-Verified Excel**: https://lineitemflow.com/convert/multi-page-pdf-invoice-to-excel-line-items
 - **Supplier Bill PDF → Xero CSV (AU/UK/NZ/US TaxType Presets)**: https://lineitemflow.com/convert/supplier-bill-pdf-to-xero-csv
 - **Flat-Pricing Dext Alternative ($0 Extra Per Client)**: https://lineitemflow.com/convert/dext-alternative-flat-pricing
-- **30-Second Video Walkthrough**: https://youtu.be/SwNpb38-hok
+- **Step-by-Step Estimator Guide (40-Line Lumber PDFs → Excel)**: https://dev.to/_ec1ae10dd18d99b2c373/how-construction-estimators-custom-builders-convert-40-line-lumber-yard-pdfs-into-math-verified-c2h
+- **30-Second Video Demos**: [QBO Multi-Line Bills CSV](https://youtu.be/SwNpb38-hok) · [PDF Invoice to Math-Verified Excel](https://youtu.be/MaOA7oCg7iU)
