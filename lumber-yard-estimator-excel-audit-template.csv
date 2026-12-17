@@ -1,0 +1,10 @@
+Invoice No,Vendor,Invoice Date,Job Code,SKU,Description,Ordered Qty,Shipped Qty,Unit,Unit Price,Line Total,Notes
+INV-2026-8832,Northstar Lumber & Building Supply,2026-12-15,JOB-412-OAKRIDGE,LUM-248SPF,2x4x8 SPF Kiln-Dried Stud,120,120,EA,4.85,582.00,Framing package
+INV-2026-8832,Northstar Lumber & Building Supply,2026-12-15,JOB-412-OAKRIDGE,LUM-2610SPF,2x6x10 SPF #2 Framing Lumber,85,85,EA,8.90,756.50,Exterior walls
+INV-2026-8832,Northstar Lumber & Building Supply,2026-12-15,JOB-412-OAKRIDGE,PLY-716OSB,7/16 in x 4x8 OSB Structural Sheathing,60,60,SHT,18.75,1125.00,Roof & wall decking
+INV-2026-8832,Northstar Lumber & Building Supply,2026-12-15,JOB-412-OAKRIDGE,LVL-1341178,1-3/4 x 11-7/8 x 16ft Engineered LVL Beam,4,4,EA,134.50,538.00,Garage header
+INV-2026-8832,Northstar Lumber & Building Supply,2026-12-15,JOB-412-OAKRIDGE,HDW-LUS28,Simpson Strong-Tie LUS28 Joist Hangers (Box/50),4,4,BOX,64.00,256.00,Floor joists
+INV-2026-8832,Northstar Lumber & Building Supply,2026-12-15,JOB-412-OAKRIDGE,HDW-300NAIL,3 in x 0.131 Framing Nails 21-Deg (2500ct),5,5,BOX,49.20,246.00,Pneumatic framing
+INV-2026-8832,Northstar Lumber & Building Supply,2026-12-15,JOB-412-OAKRIDGE,TRM-CED16,1x6x12 Western Red Cedar Fascia,30,0,EA,24.50,0.00,BACKORDERED - Verify Shipped Qty = 0
+INV-2026-8832,Northstar Lumber & Building Supply,2026-12-15,JOB-412-OAKRIDGE,FRT-BOOM,Jobsite Boom Truck Delivery & Unload,1,1,TRIP,165.00,165.00,Delivery surcharge
+INV-2026-8832,Northstar Lumber & Building Supply,2026-12-15,JOB-412-OAKRIDGE,DSC-PRO5,Builder Volume Trade Discount (-5%),1,1,LOT,-175.18,-175.18,5% off stocked lumber & hardware
